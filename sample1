@@ -1,0 +1,3 @@
+def sample_function:
+  print("hello this is my first program")
+sample_function()
